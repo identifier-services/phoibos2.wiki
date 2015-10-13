@@ -1,1 +1,1 @@
-http://jlsc-pub.org/10/volume/3/issue/2/
+JLSC special issue: http://jlsc-pub.org/10/volume/3/issue/2/ (not sure if this is the right issue).
