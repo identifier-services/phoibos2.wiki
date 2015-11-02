@@ -4,7 +4,9 @@
 
 This wiki contains planning documents for the workshops, and can be used for recording notes during the workshop.
 
-See the menu of pages to the right. -->
+See the menu of pages on the right.
+
+We want to give people working with identifiers the opportunity step out of their usual sphere and think about next generation problems, not only those problems they have at hand. Therefore, we propose a workshop in which people will be asked to not only state problems and articulate solution, but will be asked imagine those problems for double or triple the amount of data they currently have, and for related data in some other domain. This workshop should be a venue to pose questions related to future possibilities and more open science.
 
 ## Expected Outcomes
 1.     Map of the current identifier technology landscape, focusing on how pieces that are currently disconnected might work together. This should be a map both literally (in the form of a figure) and figuratively (in text).
