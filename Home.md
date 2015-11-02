@@ -4,6 +4,8 @@
 
 This wiki contains planning documents for the workshops, and can be used for recording notes during the workshop.
 
+See the menu of pages to the right. -->
+
 ## Expected Outcomes
 1.     Map of the current identifier technology landscape, focusing on how pieces that are currently disconnected might work together. This should be a map both literally (in the form of a figure) and figuratively (in text).
 2.     List of the most pressing research questions and practical challenges in identifier technology.
