@@ -9,7 +9,7 @@ Workshop planners: see [this page](https://docs.google.com/document/d/1GtXCRf0iV
 * Astronomy
 * Library/Information Science
 
-### Fora for announcing workshop:
+### Fora for announcing workshop (send link to survey):
 Earthcube mailing list,
 
 iSamples RCN list,
@@ -24,7 +24,7 @@ EZID listserve <EZID-L@listserv.ucop.edu>,
 
 AgBio Databases
 
-Twitter
+Social Media (Twitter, Facebook, ask iPlant and TACC to promote)
 
 ### Other documents
 [Invitees & Invitation Letter](https://docs.google.com/document/d/1GtXCRf0iVEjuwRV2gwD1gvEkd2myNQ4eGnh8n1IRLj4/edit)
