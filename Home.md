@@ -1,5 +1,5 @@
 # Welcome to the PHOIBOS2 wiki!
-Practical Hacking On Identifiers at BiOSphere2
+## Practical Hacking On Identifiers at BiOSphere2
 
 ![Phoibos](https://raw.githubusercontent.com/identifier-services/phoibos/master/docs/images/Phoibos2-small.png?raw=true)
 
