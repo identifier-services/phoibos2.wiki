@@ -1,5 +1,5 @@
 # Welcome to the PHOIBOS2 wiki!
-
+Practical Hacking On Identifiers at BiOSphere2
 ![Phoibos](https://raw.githubusercontent.com/identifier-services/phoibos/master/docs/images/Phoibos2-small.png?raw=true)
 
 This wiki contains planning documents for the workshops, and can be used for recording notes during the workshop. See the menu of pages on the right.
