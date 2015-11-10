@@ -1,5 +1,6 @@
 # Welcome to the PHOIBOS2 wiki!
 ## Practical Hacking On Identifiers at BiOSphere2
+[Workshop application](https://docs.google.com/forms/d/1m1paDJjRigPLw0PaLFlS5D2bfvJ2iGwP6W_bsvcMEYI/viewform) now available!
 
 ![Phoibos](https://raw.githubusercontent.com/identifier-services/phoibos/master/docs/images/Phoibos2-small.png?raw=true)
 
