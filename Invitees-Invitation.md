@@ -2,10 +2,6 @@
 Workshop planners: see [this page](https://docs.google.com/document/d/1GtXCRf0iVEjuwRV2gwD1gvEkd2myNQ4eGnh8n1IRLj4/edit) for initial list of targeted invitees. This is not a public page.
 
 ### Fora for announcing workshop (send link to survey):
-
-
-
-### Organizations/Institutions 
 (In progress - not complete)
 * Earthcube mailing list - posted on http://earthcube.org/forums/earthcube-community
 * iSamples RCN list - sent to isamples@earthcube.org
