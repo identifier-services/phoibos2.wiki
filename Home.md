@@ -6,6 +6,7 @@
 This wiki contains planning documents for the workshops, and can be used for recording notes during the workshop. See the menu of pages on the right, including a link to the [agenda](https://github.com/identifier-services/phoibos2/wiki/Agenda-for-PHOIBOS2).
 
 This workshop has three primary objectives:
+
 1. Document the current status of identifier technologies across scientific disciplines. 
 2. Identify pressing needs in identifier technologies and services. 
 3. Articulate solutions in identifier technologies and services.
