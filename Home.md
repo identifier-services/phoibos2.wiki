@@ -15,6 +15,8 @@ This workshop has three primary objectives:
 
 We want people working with identifier to step out of their usual sphere and think about next generation problems, not only those problems they have at hand. Therefore, we propose a workshop in which people will be asked to not only state problems and articulate solution, but will be asked imagine those problems for double or triple the amount of data they currently have, and for related data in some other domain. This workshop should be a venue to pose questions related to future possibilities and more open science.
 
+This workshop is funded by the National Science Foundation, with logistical support from the iPlant Collaborative.
+
 ## Expected Outcomes
 1.     Map of the current identifier technology landscape, focusing on how pieces that are currently disconnected might work together. This should be a map both literally (in the form of a figure) and figuratively (in text).
 2.     List of the most pressing research questions and practical challenges in identifier technology.
