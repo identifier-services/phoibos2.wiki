@@ -18,6 +18,14 @@ We want people working with identifier to step out of their usual sphere and thi
 
 This workshop is funded by the National Science Foundation, with logistical support from the iPlant Collaborative.
 
+## Confirmed keynote speakers:
+* Carole Goble - University of Manchester
+* Ruth Duerr- Ronin Institute for Independent Scholarship
+* John Kunze - California Digital Library
+* Kerstin Lehnert - Lemont-Doherty Earth Observatory
+* Julie McMurray - Oregon Health Science University
+* Henry Thompson - University of Edinburgh
+
 ## Expected Outcomes
 1.     Map of the current identifier technology landscape, focusing on how pieces that are currently disconnected might work together. This should be a map both literally (in the form of a figure) and figuratively (in text).
 2.     List of the most pressing research questions and practical challenges in identifier technology.
