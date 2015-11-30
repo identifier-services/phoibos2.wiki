@@ -2,7 +2,7 @@
 
 **[Workshop application](https://docs.google.com/forms/d/1m1paDJjRigPLw0PaLFlS5D2bfvJ2iGwP6W_bsvcMEYI/viewform) now available!**
 
-**Application Deadline extended to Dec. 6, 2015"
+**Application Deadline extended to Dec. 6, 2015**
 
 In the era of big data and informatics, there is growing awareness among scientists and scientific data managers of the need for permanent, globally unique identifiers for both physical specimens and digital data, leading to the development of new systems for minting, tracking, resolving, and querying identifiers. However, existing identifier systems have not yet been put to the test with the types of very large, multidisciplinary datasets that loom on the horizon, and developing an identifier infrastructure for really big data (pre- and post-publication) is crucial next step.
 
