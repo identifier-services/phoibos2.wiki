@@ -2,6 +2,8 @@
 
 **[Workshop application](https://docs.google.com/forms/d/1m1paDJjRigPLw0PaLFlS5D2bfvJ2iGwP6W_bsvcMEYI/viewform) now available!**
 
+**Application Deadline extended to Dec. 6, 2015"
+
 In the era of big data and informatics, there is growing awareness among scientists and scientific data managers of the need for permanent, globally unique identifiers for both physical specimens and digital data, leading to the development of new systems for minting, tracking, resolving, and querying identifiers. However, existing identifier systems have not yet been put to the test with the types of very large, multidisciplinary datasets that loom on the horizon, and developing an identifier infrastructure for really big data (pre- and post-publication) is crucial next step.
 
 During the three day [PHOIBOS2 workshop] (https://github.com/identifier-services/phoibos2/wiki) at the world-renowned [Biosphere 2] (http://b2science.org/) in Oracle, Arizona, identifier practitioners and data generators will come together to summarize the current state of the field, identify and elucidate the technical issues, and develop solutions. PHOIBOS2 will incorporate elements of a hackathon, but outputs may also include non-technical products like a draft proposal, a survey, or educational materials. At the meeting, groups of participants will be asked to identify a problem and articulate what a system that solved the problem would look like, including technologies, support material, and a business model. We aim to develop a vision of an identifier infrastructure that spans the entire data lifecycle in the context of very large, complex, multi-disciplinary, research-oriented datasets. 
