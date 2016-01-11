@@ -1,7 +1,7 @@
 # Welcome to the PHOIBOS2 wiki!
 ## Practical Hacking On Identifiers at BiOSphere2 (PHOIBOS2), Feb. 17-19, 2016, Oracle, Arizona, USA
 
-**Application Deadline extended to Dec. 6, 2015:** [Workshop application](https://docs.google.com/forms/d/1m1paDJjRigPLw0PaLFlS5D2bfvJ2iGwP6W_bsvcMEYI/viewform).
+**RSVP forms have been returned. We will determine by Jan. 18 if there is any additional travel support available and contact applicants if so.**
 
 ![Phoibos](https://raw.githubusercontent.com/identifier-services/phoibos/master/docs/images/Phoibos2-small.png?raw=true)
 
@@ -19,11 +19,11 @@ We want people working with identifier to step out of their usual sphere and thi
 This workshop is funded by the National Science Foundation, with logistical support from the iPlant Collaborative.
 
 ## Confirmed keynote speakers:
-* Carole Goble - University of Manchester
+* Carole Goble - University of Manchester - CANCELLED
 * Ruth Duerr- Ronin Institute for Independent Scholarship
 * John Kunze - California Digital Library
 * Kerstin Lehnert - Lemont-Doherty Earth Observatory
-* Julie McMurray - Oregon Health Science University
+* Julie McMurray - Oregon Health Science University (remote)
 * Henry Thompson - University of Edinburgh
 
 ## Expected Outcomes
