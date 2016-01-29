@@ -15,7 +15,7 @@ When you arrive at B2, please proceed to the visitor entrance. There will be som
 
 In the event of emergency, you can call the B2 security guard at xxxxx or from the phone in the visitor center or at the gate. 
 
-If you have flight delays and will not arrive when planned, please call or text Ramona at 516-885-8005 or send an email to rwalls@cyverse.org.
+If you have flight delays and will not arrive when planned, please call or text Ramona or send an email to rwalls_at_cyverse.org.
 
 Please do not enter restricted areas while at B2 and try not to lock yourself out of your casita late at night.
 
