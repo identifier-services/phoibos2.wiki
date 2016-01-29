@@ -18,13 +18,18 @@ We want people working with identifier to step out of their usual sphere and thi
 
 This workshop is funded by the National Science Foundation, with logistical support from the iPlant Collaborative.
 
-## Confirmed keynote speakers:
-* Carole Goble - University of Manchester - CANCELLED
-* Ruth Duerr- Ronin Institute for Independent Scholarship
-* John Kunze - California Digital Library
-* Kerstin Lehnert - Lemont-Doherty Earth Observatory
-* Julie McMurray - Oregon Health Science University (remote)
-* Henry Thompson - University of Edinburgh
+## "Lightning Keynote" speakers:
+
+John Kunze - University of California, EZID
+Kerstin Lenhart - Lemont Doherty Earth Observatory, IGSN
+Ruth Duerr - Ronin Institute for Independent Scholarship
+Geoffrey Bilder - CrossRef (remote)
+Ryan Shaw - University of North Carolina, PERIODO
+Nirav Merchant - CyVerse, big data
+Maria Esteva - Texas Advanced Computing Center, Identifier Services
+Julie McMurray - Oregon Health Science University, Force 11 (remote)
+Nick Juty- ELIXIR/CORBEL/Identifiers.org/EBI
+Henry Thompson - Edinburgh University, W3C
 
 ## Expected Outcomes
 1.     Map of the current identifier technology landscape, focusing on how pieces that are currently disconnected might work together. This should be a map both literally (in the form of a figure) and figuratively (in text).
