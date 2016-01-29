@@ -1,6 +1,5 @@
-# PHOIBOS 2/Biosphere 2 Logistics 
-
-**Dates:** Feb. 16-20, 2016
+## Dates:
+Feb. 16-20, 2016
 
 ## Transportation
 
