@@ -18,15 +18,15 @@ This workshop is funded by the National Science Foundation, with logistical supp
 
 ## "Lightning Keynote" speakers:
 
-John Kunze - University of California, EZID 
-Kerstin Lenhart - Lemont Doherty Earth Observatory, IGSN 
-Ruth Duerr - Ronin Institute for Independent Scholarship 
-Geoffrey Bilder - CrossRef (remote) 
-Ryan Shaw - University of North Carolina, PERIODO 
-Nirav Merchant - CyVerse, big data 
-Maria Esteva - Texas Advanced Computing Center, Identifier Services 
-Julie McMurray - Oregon Health Science University, Force 11 (remote) 
-Nick Juty- ELIXIR/CORBEL/Identifiers.org/EBI 
+John Kunze - University of California, EZID  
+Kerstin Lenhart - Lemont Doherty Earth Observatory, IGSN  
+Ruth Duerr - Ronin Institute for Independent Scholarship  
+Geoffrey Bilder - CrossRef (remote)  
+Ryan Shaw - University of North Carolina, PERIODO  
+Nirav Merchant - CyVerse, big data  
+Maria Esteva - Texas Advanced Computing Center, Identifier Services  
+Julie McMurray - Oregon Health Science University, Force 11 (remote)  
+Nick Juty- ELIXIR/CORBEL/Identifiers.org/EBI  
 Henry Thompson - Edinburgh University, W3C
 
 ## Expected Outcomes
