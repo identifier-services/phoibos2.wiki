@@ -1,8 +1,6 @@
 # Welcome to the PHOIBOS2 wiki!
 ## Practical Hacking On Identifiers at BiOSphere2 (PHOIBOS2), Feb. 17-19, 2016, Oracle, Arizona, USA
 
-**RSVP forms have been returned. We will determine by Jan. 18 if there is any additional travel support available and contact applicants if so.**
-
 ![Phoibos](https://raw.githubusercontent.com/identifier-services/phoibos/master/docs/images/Phoibos2-small.png?raw=true)
 
 This wiki contains planning documents for the workshops, and can be used for recording notes during the workshop. See the menu of pages on the right, including a link to the [agenda](https://github.com/identifier-services/phoibos2/wiki/Agenda-for-PHOIBOS2).
