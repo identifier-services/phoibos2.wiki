@@ -1,4 +1,7 @@
 ## Draft Agenda - Subject to change
+
+## Revised agenda will be uploaded soon. Stay tuned.
+
 Dates: Feb. 17-19, 2016
 Location: [Biosphere 2](http://b2science.org/), Oracle, AZ
 
