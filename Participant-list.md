@@ -1,6 +1,6 @@
-Adu-Gyamfi, Anthony - UNIVERSITY OF GHANA
-Amariles, Daniel - Instituto Alexander von Humboldt
-Arko, Robert - LDEO
+Adu-Gyamfi, Anthony - UNIVERSITY OF GHANA 
+Amariles, Daniel - Instituto Alexander von Humboldt 
+Arko, Robert - LDEO 
 Beltran, Nestor - SiB Colombia - Humboldt Institute
 Bodenreider, Olvier - National Library of Medicine
 Calvert, Scout - UCLA and CLIR (Council on Library and Information Resources)
