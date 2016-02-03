@@ -46,5 +46,5 @@ Wilson, Dan - UC Davis
 Zhang, Qian - UIUC  
 
 
-Joyce, Kathy - MK Joyce Associates (facilitator)
-Cragin, Melissa  - National Science Foundation (observer)
+Joyce, Kathy - MK Joyce Associates (facilitator)  
+Cragin, Melissa  - National Science Foundation (observer)  
