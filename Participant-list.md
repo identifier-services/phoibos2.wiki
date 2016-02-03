@@ -1,4 +1,3 @@
-Adu-Gyamfi, Anthony - UNIVERSITY OF GHANA  
 Amariles, Daniel - Instituto Alexander von Humboldt  
 Arko, Robert - LDEO  
 Beltran, Nestor - SiB Colombia - Humboldt Institute  
@@ -7,19 +6,20 @@ Calvert, Scout - UCLA and CLIR (Council on Library and Information Resources)
 Chapman, Kimberly - University of Arizona Libraries  
 Debarry, Jeremy - CyVerse  
 Deck, John - University of California at Berkeley and Biocode, LLC  
+Duerr, Ruth - Ronin Institute for Independent Scholarship  
 Esteva, Maria - UT Austin/TACC  
 Franz, Nico - Arizona State University  
 Frumkin, Jeremy - UA  
 Gilbert, Edward - Symbiota / ASU  
-Gillespie, Tom - UCSD 
+Gillespie, Tom - UCSD  
 Grajales Olarte, Laura Valentina - Instituto Alexander Von Humboldt  
 Grethe, Jeffrey - University of California, San Diego  
 Han, Yan - University of Arizona  
 Hangsterfer, Alex - Scripps Institution of Oceanography  
 Hanlon, Matthew - TACC  
 Heidorn, Bryan - Univ of Arizona  
-Hendrickson, Dean - UT Austin
-James, Shelley - iDigBio  
+Hendrickson, Dean - UT Austin  
+James, Shelley - iDIgBio  
 Janee, Greg - California Digital Library; UC Santa Barbara  
 Jenkyns, Reyna - Ocean Networks Canada  
 Juty, Nick - EMBL-EBI  
@@ -38,7 +38,8 @@ Riccardi, Greg - Florida State U
 Schulz, Katja - Smithsonian National Museum of Natural History  
 Shaw, Ryan - University of North Carolina at Chapel Hill  
 Subramanian, Chelakara - Florida Tech  
+Sweat, Sandra - Texas Advanced Computing Center  
 Thessen, Anne - EOL  
 Vaidya, Gaurav - University of Colorado Boulder  
-Walls, Ramona - UC Davis  
+Walls, Ramona - University of Arizona  
 Wilson, Dan - UIUC  
