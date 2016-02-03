@@ -15,9 +15,6 @@ Gillespie, Tom - UCSD
 Grajales Olarte, Laura Valentina - Instituto Alexander Von Humboldt  
 Grethe, Jeffrey - University of California, San Diego  
 Han, Yan - University of Arizona  
-
-Joyce, Kathy - MK Joyce Associates (facilitator)
-Cragin, Melissa  - National Science Foundation (observer)
 Hangsterfer, Alex - Scripps Institution of Oceanography  
 Hanlon, Matthew - TACC  
 Heidorn, Bryan - Univ of Arizona  
@@ -47,3 +44,7 @@ Vaidya, Gaurav - University of Colorado Boulder
 Walls, Ramona - University of Arizona  
 Wilson, Dan - UC Davis  
 Zhang, Qian - UIUC  
+
+
+Joyce, Kathy - MK Joyce Associates (facilitator)
+Cragin, Melissa  - National Science Foundation (observer)
