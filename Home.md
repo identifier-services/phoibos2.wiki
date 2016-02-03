@@ -19,7 +19,7 @@ This workshop is funded by the National Science Foundation, with logistical supp
 ## "Lightning Keynote" speakers:
 
 John Kunze - University of California, EZID  
-Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V. 
+Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V.  
 Ruth Duerr - Ronin Institute for Independent Scholarship  
 Geoffrey Bilder - CrossRef (remote)  
 Ryan Shaw - University of North Carolina, PERIODO  
