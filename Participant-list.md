@@ -42,4 +42,5 @@ Sweat, Sandra - Texas Advanced Computing Center
 Thessen, Anne - EOL  
 Vaidya, Gaurav - University of Colorado Boulder  
 Walls, Ramona - University of Arizona  
-Wilson, Dan - UIUC  
+Wilson, Dan - UC Davis  
+Zhang, Qian - UIUC  
