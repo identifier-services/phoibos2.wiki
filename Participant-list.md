@@ -32,7 +32,7 @@ Mathe, Barbara - American Museum of Natural History
 Merchant, Nirav - University of Arizona  
 Mozzherin, Dmitry - University of Illinois  
 Oxnam, Maliaca - University of Arizona  
-Poelen, Jorrit - independent  
+Poelen, Jorrit - independent, [Global Biotic Interactions](http://www.globalbioticinteractions.org)  
 Ramdeen, Sarah - UNC-SILS  
 Riccardi, Greg - Florida State U  
 Schulz, Katja - Smithsonian National Museum of Natural History  
