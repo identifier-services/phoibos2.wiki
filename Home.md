@@ -22,7 +22,7 @@ John Kunze - University of California, EZID
 Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V.  
 Ruth Duerr - Ronin Institute for Independent Scholarship  
 Geoffrey Bilder - CrossRef (remote)  
-Ryan Shaw - University of North Carolina, PERIODO  
+Ryan Shaw - University of North Carolina, PERIODO - "Identifying Ideas"  
 Nirav Merchant - CyVerse, big data  
 Maria Esteva - Texas Advanced Computing Center, Identifier Services  
 Julie McMurray - Oregon Health Science University, Force 11 (remote)  
