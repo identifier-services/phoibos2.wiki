@@ -38,6 +38,7 @@ Riccardi, Greg - Florida State U
 Schulz, Katja - Smithsonian National Museum of Natural History  
 Shaw, Ryan - University of North Carolina at Chapel Hill  
 Subramanian, Chelakara - Florida Tech  
+Stanish, Lee - NEON  
 Sweat, Sandra - Texas Advanced Computing Center  
 Thessen, Anne - EOL  
 Vaidya, Gaurav - University of Colorado Boulder  
