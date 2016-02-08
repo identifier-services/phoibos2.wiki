@@ -22,12 +22,13 @@ John Kunze - University of California, EZID
 Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V.  
 Ruth Duerr - Ronin Institute for Independent Scholarship  
 Geoffrey Bilder - CrossRef (remote)  
-Ryan Shaw - University of North Carolina, PERIODO - "Identifying Ideas"  
+Ryan Shaw - University of North Carolina - "Identifying Ideas"  
 Nirav Merchant - CyVerse, big data  
 Maria Esteva - Texas Advanced Computing Center, Identifier Services  
-Julie McMurray - Oregon Health Science University, Force 11 (remote)  
+Julie McMurray - Oregon Health Science University (remote)  
 Nick Juty- ELIXIR/CORBEL/Identifiers.org/EBI  
-Henry Thompson - Edinburgh University, W3C
+Henry Thompson - Edinburgh University - "Naming authority: who'son top, if anyone?"
+
 
 ## Expected Outcomes
 1.     Map of the current identifier technology landscape, focusing on how pieces that are currently disconnected might work together. This should be a map both literally (in the form of a figure) and figuratively (in text).
