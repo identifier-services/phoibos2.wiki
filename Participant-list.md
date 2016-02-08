@@ -41,6 +41,7 @@ Subramanian, Chelakara - Florida Tech
 Stanish, Lee - NEON  
 Sweat, Sandra - Texas Advanced Computing Center  
 Thessen, Anne - EOL  
+Thompson, Henry S. - Edinburgh University  
 Vaidya, Gaurav - University of Colorado Boulder  
 Walls, Ramona - University of Arizona  
 Wilson, Dan - UC Davis  
