@@ -1,6 +1,6 @@
-Amariles, Daniel - Instituto Alexander von Humboldt  
+Amariles, Daniel - [SiB Colombia](http://www.sibcolombia.net) - Instituto Alexander von Humboldt  
 Arko, Robert - LDEO  
-Beltran, Nestor - SiB Colombia - Humboldt Institute  
+Beltran, Nestor - [SiB Colombia](http://www.sibcolombia.net) - Instituto Alexander von Humboldt 
 Bodenreider, Olvier - National Library of Medicine  
 Calvert, Scout - UCLA and CLIR (Council on Library and Information Resources)  
 Chapman, Kimberly - University of Arizona Libraries  
@@ -12,7 +12,7 @@ Franz, Nico - Arizona State University
 Frumkin, Jeremy - UA  
 Gilbert, Edward - Symbiota / ASU  
 Gillespie, Tom - UCSD  
-Grajales Olarte, Laura Valentina - Instituto Alexander Von Humboldt  
+Grajales Olarte, Laura Valentina - [SiB Colombia](http://www.sibcolombia.net) - Instituto Alexander Von Humboldt  
 Grethe, Jeffrey - University of California, San Diego  
 Han, Yan - University of Arizona  
 Hangsterfer, Alex - Scripps Institution of Oceanography  
