@@ -20,14 +20,14 @@ This workshop is funded by the National Science Foundation, with logistical supp
 
 John Kunze - University of California, EZID  
 Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V.  
-Ruth Duerr - Ronin Institute for Independent Scholarship  
+Ruth Duerr - Ronin Institute for Independent Scholarship - “Reproducibility and the challenge of identifying everything!”  
 Geoffrey Bilder - CrossRef (remote)  
 Ryan Shaw - University of North Carolina - "Identifying Ideas"  
 Nirav Merchant - CyVerse, big data  
 Maria Esteva - Texas Advanced Computing Center, Identifier Services  
 Julie McMurray - Oregon Health Science University (remote)  
 Nick Juty- ELIXIR/CORBEL/Identifiers.org/EBI  
-Henry Thompson - Edinburgh University - "Naming authority: who'son top, if anyone?"
+Henry Thompson - Edinburgh University - "Naming authority: who's on top, if anyone?"
 
 
 ## Expected Outcomes
