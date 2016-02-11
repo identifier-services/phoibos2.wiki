@@ -18,7 +18,7 @@ This workshop is funded by the National Science Foundation, with logistical supp
 
 ## "Lightning Keynote" speakers:
 
-John Kunze - University of California, EZID  
+John Kunze - University of California, EZID - "Identifiers obey Resolvers not Schemes"  
 Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V.  
 Ruth Duerr - Ronin Institute for Independent Scholarship - “Reproducibility and the challenge of identifying everything!”  
 Geoffrey Bilder - CrossRef (remote)  
