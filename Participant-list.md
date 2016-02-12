@@ -2,7 +2,7 @@ Amariles, Daniel - [SiB Colombia](http://www.sibcolombia.net) - Instituto Alexan
 Arko, Robert - LDEO  
 Beltran, Nestor - [SiB Colombia](http://www.sibcolombia.net) - Instituto Alexander von Humboldt 
 Bodenreider, Olvier - National Library of Medicine  
-Calvert, Scout - UCLA and CLIR (Council on Library and Information Resources)  
+[Calvert, Scout](http://windloochie.net/scout/) - [UCLA](http://orcid.org/0000-0001-7283-1098) and CLIR (Council on Library and Information Resources)  
 Chapman, Kimberly - University of Arizona Libraries  
 Debarry, Jeremy - CyVerse  
 Deck, John - University of California at Berkeley and Biocode, LLC  
