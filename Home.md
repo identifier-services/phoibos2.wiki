@@ -18,17 +18,18 @@ This workshop is funded by the National Science Foundation, with logistical supp
 
 ## "Lightning Keynote" speakers:
 
-John Kunze - University of California, EZID - "Identifiers obey Resolvers not Schemes"  
-Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V.  
-Ruth Duerr - Ronin Institute for Independent Scholarship - “Reproducibility and the challenge of identifying everything!”  
-Geoffrey Bilder - CrossRef (remote)  
-Ryan Shaw - University of North Carolina - "Identifying Ideas"  
-Nirav Merchant - CyVerse, big data  
-Maria Esteva - Texas Advanced Computing Center, Identifier Services  
-Julie McMurray - Oregon Health Science University (remote)  
-Nick Juty- ELIXIR/CORBEL/Identifiers.org/EBI  
-Henry Thompson - Edinburgh University - "Naming authority: who's on top, if anyone?"
 
+Ruth Duerr - Ronin Institute for Independent Scholarship - “Reproducibility and the challenge of identifying everything!”  
+Nirav Merchant - CyVerse, big data - TBD   
+Ryan Shaw - University of North Carolina - "Identifying Ideas"  
+Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V. - TDB  
+Geoffrey Bilder - CrossRef (remote) - TBD   
+
+Maria Esteva - Texas Advanced Computing Center, Identifier Services - "Investigating next generation identifier services in the midst of decentralized, distributed, redundant, and big data collections"    
+John Kunze - University of California, EZID - "Identifiers obey Resolvers not Schemes"  
+Nick Juty- ELIXIR/CORBEL/Identifiers.org/EBI - TBD  
+Henry Thompson - Edinburgh University - "Naming authority: who's on top, if anyone?"
+Julie McMurray - Oregon Health Science University (remote) - TBD  
 
 ## Expected Outcomes
 1.     Map of the current identifier technology landscape, focusing on how pieces that are currently disconnected might work together. This should be a map both literally (in the form of a figure) and figuratively (in text).
