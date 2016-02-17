@@ -4,7 +4,7 @@ Beltran, Nestor - [SiB Colombia](http://www.sibcolombia.net) - Instituto Alexand
 Bodenreider, Olvier - National Library of Medicine  
 [Calvert, Scout](http://windloochie.net/scout/) - [UCLA](http://orcid.org/0000-0001-7283-1098) and CLIR (Council on Library and Information Resources)  
 Chapman, Kimberly - University of Arizona Libraries  
-Debarry, Jeremy - CyVerse  
+DeBarry, Jeremy - CyVerse - [http://orcid.org/0000-0001-5718-2675](http://orcid.org/0000-0001-5718-2675)  
 Deck, John - University of California at Berkeley and Biocode, LLC  
 Duerr, Ruth - Ronin Institute for Independent Scholarship  
 Esteva, Maria - UT Austin/TACC  
