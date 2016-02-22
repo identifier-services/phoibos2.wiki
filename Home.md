@@ -18,13 +18,10 @@ This workshop is funded by the National Science Foundation, with logistical supp
 
 ## "Lightning Keynote" speakers:
 
-
 Ruth Duerr - Ronin Institute for Independent Scholarship - “Reproducibility and the challenge of identifying everything!”  
 Nirav Merchant - CyVerse, big data - TBD   
 Ryan Shaw - University of North Carolina - "Identifying Ideas"  
 Nico Franz - Arizona State University - "Identifying and aligning taxonomic concepts"
-Kerstin Lehnert - Lamont-Doherty Earth Observatory, IGSN e.V. - TDB  
-Geoffrey Bilder - CrossRef (remote) - TBD   
 
 Maria Esteva - Texas Advanced Computing Center, Identifier Services - "Investigating next generation identifier services in the midst of decentralized, distributed, redundant, and big data collections"    
 John Kunze - University of California, EZID - "Identifiers obey Resolvers not Schemes"  
